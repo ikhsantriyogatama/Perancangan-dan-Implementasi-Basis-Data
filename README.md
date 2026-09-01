@@ -232,27 +232,3 @@ File `Query.sql` berisi **7 advanced query** berupa `CREATE VIEW`, antara lain:
 | **Apache (XAMPP/Laragon)** | Web server lokal |
 
 ---
-
-## 👥 Anggota Kelompok 5
-
-> *Silakan tambahkan nama anggota kelompok di sini*
-
-| No | Nama | NIM |
-|----|------|-----|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-
----
-
-## 📄 Lisensi
-
-Proyek ini dibuat untuk keperluan akademik mata kuliah **Perancangan dan Implementasi Basis Data**.
-
----
-
-<p align="center">
-  <i>🌱 "Keanekaragaman hayati adalah warisan dunia yang harus kita jaga." 🌱</i>
-</p>
