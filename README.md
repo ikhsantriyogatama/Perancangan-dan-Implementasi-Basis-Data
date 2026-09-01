@@ -1,9 +1,6 @@
 # 🌿 Biodiversity Pedia — Ensiklopedia Keanekaragaman Hayati Berbasis Web
 
 Aplikasi web ensiklopedia keanekaragaman hayati yang dibangun menggunakan **PHP**, **MySQL**, dan **CSS**. Proyek ini merupakan **Final Project** mata kuliah **Perancangan dan Implementasi Basis Data**.
-
-> **Kelompok 5** — Program Studi Informatika
-
 ---
 
 ## 📌 Deskripsi Proyek
